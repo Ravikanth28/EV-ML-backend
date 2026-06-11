@@ -63,3 +63,7 @@ Example:
 ```
 
 If you want to send string values for the categorical fields, add a `feature_encodings.json` file next to `app.py` with the same encoding used during training.
+
+Without that file, the API cannot reconstruct the category-to-number mapping from `rf_model.pkl` alone because the saved model is only the trained regressor, not the preprocessing pipeline.
+
+The current project includes a dataset-derived `feature_encodings.json`, so the `/predict` endpoint can accept human-readable values like `Tata Tiago EV`, `Hatchback`, and `City` and convert them to the correct numeric codes before prediction.

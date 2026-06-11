@@ -118,6 +118,7 @@ def create_app() -> Flask:
                 "expected_features": FEATURES,
                 "categorical_features": sorted(CATEGORICAL_FEATURES),
                 "encoding_file_present": bool(feature_encodings),
+                "categorical_conversion": "enabled only when feature_encodings.json contains the training-time category mapping",
             }
         )
 

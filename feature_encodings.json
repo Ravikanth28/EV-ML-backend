@@ -1,0 +1,29 @@
+{
+  "Vehicle_Model": {
+    "Mahindra BE 6": 0,
+    "Mahindra XEV 9e": 1,
+    "Mahindra XUV400 EV": 2,
+    "Mercedes EQS": 3,
+    "Mercedes EQS SUV": 4,
+    "Tata Harrier EV": 5,
+    "Tata Punch EV": 6,
+    "Tata Tiago EV": 7
+  },
+  "Category": {
+    "Hatchback": 0,
+    "Luxury SUV": 1,
+    "Luxury Sedan": 2,
+    "SUV": 3
+  },
+  "Road_Type": {
+    "City": 0,
+    "Highway": 1,
+    "Mixed": 2
+  },
+  "Weather": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+  }
+}
